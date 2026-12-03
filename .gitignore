@@ -1,0 +1,25 @@
+# Terraform working folder
+.terraform/
+
+# State files (contain account ID, resource IDs, IPs)
+*.tfstate
+*.tfstate.*
+
+# Lock info and crash logs
+.terraform.tfstate.lock.info
+crash.log
+crash.*.log
+
+# Variable files (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Saved plan files
+*.tfplan
+
+# Packer build output
+packer/manifest.json
+packer_cache/
+
+# Mac system file
+.DS_Store
